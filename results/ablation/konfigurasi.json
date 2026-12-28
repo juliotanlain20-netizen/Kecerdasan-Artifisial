@@ -1,0 +1,101 @@
+{
+  "versi": {
+    "python": "3.13.7",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.2",
+    "numpy": "2.4.3"
+  },
+  "knn": {
+    "n_neighbors": 5,
+    "weights": "uniform",
+    "metric": "euclidean",
+    "n_jobs": -1
+  },
+  "dt": {
+    "random_state": 42
+  },
+  "seed_cv": 42,
+  "jumlah_fold": 5,
+  "stratifikasi": "Diagnosis",
+  "target": {
+    "KNN": "Diagnosis",
+    "DT": "MMSE_Score"
+  },
+  "skenario": {
+    "KNN": [
+      "S0",
+      "S1",
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "DT": [
+      "S0",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ]
+  },
+  "kolom_dihapus": {
+    "S0": [],
+    "S1": [],
+    "S2": [
+      "MoCA_Score"
+    ],
+    "S3": [
+      "CDR_Score"
+    ],
+    "S4": [
+      "MoCA_Score",
+      "CDR_Score"
+    ],
+    "S5": [
+      "Amyloid_Beta",
+      "Total_Tau",
+      "Phosphorylated_Tau",
+      "Neurofilament_Light",
+      "Alpha_Synuclein",
+      "GFAP"
+    ],
+    "S6": [
+      "Memory_Loss",
+      "Confusion",
+      "Executive_Dysfunction",
+      "Attention_Deficit",
+      "Language_Impairment",
+      "Personality_Change",
+      "Mood_Changes",
+      "Hallucinations",
+      "Tremor",
+      "Bradykinesia",
+      "Rigidity",
+      "Gait_Instability",
+      "Muscle_Weakness",
+      "Speech_Difficulty",
+      "Fatigue"
+    ],
+    "S7": [
+      "MMSE_Score"
+    ]
+  },
+  "pengecualian_umum": [
+    "Patient_ID",
+    "Forgetfulness",
+    "Balance_Problems",
+    "Muscle_Atrophy",
+    "Swallowing_Difficulty",
+    "REM_Sleep_Behavior_Disorder",
+    "Constipation",
+    "Loss_of_Smell",
+    "Disease_Stage",
+    "Disease_Severity",
+    "Diagnosis"
+  ],
+  "ukuran_data": {
+    "train": 31500,
+    "validation": 6750,
+    "test": 6750
+  }
+}
