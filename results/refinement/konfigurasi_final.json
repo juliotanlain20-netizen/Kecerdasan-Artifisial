@@ -1,7 +1,7 @@
 {
   "versi": {
-    "python": "3.13.7",
-    "sklearn": "1.9.1",
+    "python": "3.14.0",
+    "sklearn": "1.10.0",
     "pandas": "3.0.2",
     "numpy": "2.4.3",
     "joblib": "1.6.0"
@@ -152,6 +152,7 @@
       "skenario": "S0",
       "metrik": "rmse",
       "parameter": {
+        "categorical_features": null,
         "ccp_alpha": 0.0,
         "criterion": "squared_error",
         "max_depth": 4,
