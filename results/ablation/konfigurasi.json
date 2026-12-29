@@ -1,9 +1,9 @@
 {
   "versi": {
-    "python": "3.13.7",
-    "sklearn": "1.9.1",
-    "pandas": "3.0.2",
-    "numpy": "2.4.3"
+    "python": "3.14.0",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.6.0"
   },
   "knn": {
     "n_neighbors": 5,
