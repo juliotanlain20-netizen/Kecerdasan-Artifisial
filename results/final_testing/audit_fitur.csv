@@ -1,0 +1,4 @@
+﻿Model,Jumlah fitur mentah,Target,MMSE_Score digunakan sebagai fitur,Semua fitur tersedia
+knn_final,112,Diagnosis,True,True
+knn_tanpa_mmse,111,Diagnosis,False,True
+decision_tree_final,111,MMSE_Score,False,True
